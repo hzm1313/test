@@ -1,0 +1,34 @@
+{
+    "private": true,
+    "name": "test-multi-env",
+    "version": "0.1.0",
+    "type": "module",
+    "scripts": {
+        "dev": "cross-env VITE_DISTRIBUTION_MODE=internal NODE_ENV=test vite",
+        "dev:local": "cross-env VITE_DISTRIBUTION_MODE=internal NODE_ENV=local vite",
+        "dev:test": "cross-env VITE_DISTRIBUTION_MODE=internal NODE_ENV=test vite",
+        "dev:pre": "cross-env VITE_DISTRIBUTION_MODE=internal NODE_ENV=pre vite",
+        "dev:prod": "cross-env VITE_DISTRIBUTION_MODE=internal NODE_ENV=prod vite",
+        "ex-dev": "cross-env VITE_DISTRIBUTION_MODE=external NODE_ENV=test vite",
+        "ex-dev:local": "cross-env VITE_DISTRIBUTION_MODE=external NODE_ENV=local vite",
+        "ex-dev:test": "cross-env VITE_DISTRIBUTION_MODE=external NODE_ENV=test vite",
+        "offline-dev": "cross-env VITE_DISTRIBUTION_MODE=offline NODE_ENV=local vite",
+        "build": "cross-env VITE_DISTRIBUTION_MODE=internal NODE_ENV=prod vite build",
+        "ex-build": "cross-env VITE_DISTRIBUTION_MODE=external NODE_ENV=prod vite build",
+        "offline-build": "cross-env VITE_DISTRIBUTION_MODE=offline NODE_ENV=prod vite build"
+    },
+    "dependencies": {
+        "react": "^18.2.0",
+        "react-dom": "^18.2.0",
+        "react-router-dom": "^6.23.1"
+    },
+    "devDependencies": {
+        "@types/react": "^18.2.56",
+        "@types/react-dom": "^18.2.19",
+        "@vitejs/plugin-react": "^4.3.4",
+        "cross-env": "^7.0.3",
+        "typescript": "^5.7.2",
+        "vite": "^7.0.5"
+    }
+}
+
